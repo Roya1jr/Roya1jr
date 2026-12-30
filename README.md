@@ -6,7 +6,7 @@ Software Systems & DevOps Architect with experience building scalable micro-serv
 
 **Contact:**
 
-* [![Email](https://img.shields.io/badge/-Email-blue?logo=microsoftoutlook&logoColor=white)](prince.mguni@outlook.com)
+* [![Email](https://img.shields.io/badge/-Email-blue?logo=microsoftoutlook&logoColor=white)](mailto:prince.mguni@outlook.com)
 * [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/princejr)
 * [![GitHub](https://img.shields.io/badge/-GitHub-black?logo=github&logoColor=white)](https://github.com/Roya1jr)
   
