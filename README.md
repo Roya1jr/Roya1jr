@@ -4,6 +4,14 @@
 
 Software Systems & DevOps Architect with experience building scalable micro-services, automated data pipelines, and containerised infrastructure. Focused on Go and Java backend engineering, Kubernetes, and CI/CD automation.
 
+**Contact:**
+
+* [![Email](https://img.shields.io/badge/-Email-blue?logo=microsoftoutlook&logoColor=white)](prince.mguni@outlook.com): [prince.mguni@outlook.com](mailto:prince.mguni@outlook.com)
+* [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/princejr) : [https://www.linkedin.com/in/princejr](https://www.linkedin.com/in/princejr)
+* [![GitHub](https://img.shields.io/badge/-GitHub-black?logo=github&logoColor=white)](https://github.com/Roya1jr) : [https://github.com/Roya1jr](https://github.com/Roya1jr)
+
+---
+
 [![Helix](https://img.shields.io/badge/Helix-706bc8?logo=helix&logoColor=fff)](https://helix-editor.com) [![Fish Shell](https://img.shields.io/badge/-FishShell-34C534?logo=fishshell&logoColor=white)](https://fishshell.com/) [![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?&logo=obsidian&logoColor=white)](https://obsidian.md) [![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?&logo=notepad%2b%2b&logoColor=black)](https://notepad-plus-plus.org) [![DBeaver](https://img.shields.io/badge/-DBeaver-179DB6?logo=dbeaver&logoColor=white)](https://dbeaver.io/) [![DevToys](https://img.shields.io/badge/-DevToys-68217A?logo=htmx&logoColor=white)](https://devtoys.app/) [![Zed](https://img.shields.io/badge/Zed-white?logo=zedindustries&logoColor=084CCF)](https://zed.dev)
 
 ---
@@ -21,8 +29,3 @@ Software Systems & DevOps Architect with experience building scalable micro-serv
 ---
  ![macOS](https://img.shields.io/badge/mac%20os-000000?logo=macos&logoColor=F0F0F0) ![NixOS](https://img.shields.io/badge/NIXOS-5277C3.svg?logo=NixOS&logoColor=white) [![KDE](https://img.shields.io/badge/-KDE-0F7DC2?logo=kde&logoColor=white)](https://kde.org/)
 
-**Contact:**
-
-* [![Email](https://img.shields.io/badge/-Email-blue?logo=microsoftoutlook&logoColor=white)](prince.mguni@outlook.com): [prince.mguni@outlook.com](mailto:prince.mguni@outlook.com)
-* [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?logo=linkedin-white&logoColor=fff)](https://www.linkedin.com/in/princejr) : [https://www.linkedin.com/in/princejr](https://www.linkedin.com/in/princejr)
-* [![GitHub](https://img.shields.io/badge/-GitHub-black?logo=github&logoColor=white)](https://github.com/Roya1jr) : [https://github.com/Roya1jr](https://github.com/Roya1jr)
