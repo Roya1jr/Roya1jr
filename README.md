@@ -28,7 +28,7 @@ Software Systems & DevOps Architect with experience building scalable micro-serv
 
 ---
 
-[![Helix](https://img.shields.io/badge/Helix-706bc8?logo=helix&logoColor=fff)](https://helix-editor.com) [![Fish Shell](https://img.shields.io/badge/-FishShell-34C534?logo=fishshell&logoColor=white)](https://fishshell.com/) [![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?&logo=obsidian&logoColor=white)](https://obsidian.md) [![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?&logo=notepad%2b%2b&logoColor=black)](https://notepad-plus-plus.org) [![DBeaver](https://img.shields.io/badge/-DBeaver-179DB6?logo=dbeaver&logoColor=white)](https://dbeaver.io/) [![DevToys](https://img.shields.io/badge/-DevToys-68217A?logo=htmx&logoColor=white)](https://devtoys.app/) [![Zed](https://img.shields.io/badge/Zed-white?logo=zedindustries&logoColor=084CCF)](https://zed.dev)
+[![Helix](https://img.shields.io/badge/Helix-706bc8?logo=helix&logoColor=fff)](https://helix-editor.com) [![Zsh](https://img.shields.io/badge/Zsh-F15A24?logo=zsh&logoColor=white)](https://www.zsh.org) [![Obsidian](https://img.shields.io/badge/Obsidian-%23483699.svg?&logo=obsidian&logoColor=white)](https://obsidian.md) [![Notepad++](https://img.shields.io/badge/Notepad++-90E59A.svg?&logo=notepad%2b%2b&logoColor=black)](https://notepad-plus-plus.org) [![DBeaver](https://img.shields.io/badge/-DBeaver-179DB6?logo=dbeaver&logoColor=white)](https://dbeaver.io/) [![DevToys](https://img.shields.io/badge/-DevToys-68217A?logo=htmx&logoColor=white)](https://devtoys.app/) [![Zed](https://img.shields.io/badge/Zed-white?logo=zedindustries&logoColor=084CCF)](https://zed.dev)
 
 ---
 
