@@ -17,8 +17,8 @@ Software Systems & DevOps Architect with experience building scalable micro-serv
 
 ---
 
-[![Git](https://img.shields.io/badge/git-%23F05033.svg?logo=git&logoColor=white)](https://git-scm.com) [![Bun](https://img.shields.io/badge/Bun-000?logo=bun&logoColor=fff)](https://bun.sh) [![Make](https://img.shields.io/badge/-Make-blue?logo=none)](https://www.gnu.org/software/make) [![just](https://img.shields.io/badge/just-000000?logo=just&logoColor=white)](https://just.systems)
-[![Jujutsu](https://img.shields.io/badge/Jujutsu-4A6FA5)](https://github.com/jj-vcs/jj)
+[![Git](https://img.shields.io/badge/git-%23F05033.svg?logo=git&logoColor=white)](https://git-scm.com) [![Jujutsu](https://img.shields.io/badge/Jujutsu-4A6FA5)](https://github.com/jj-vcs/jj) [![Make](https://img.shields.io/badge/-Make-blue?logo=none)](https://www.gnu.org/software/make) [![just](https://img.shields.io/badge/just-000000?logo=just&logoColor=white)](https://just.systems) [![Bun](https://img.shields.io/badge/Bun-000?logo=bun&logoColor=fff)](https://bun.sh)
+
 
 ---
 
