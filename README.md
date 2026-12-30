@@ -15,7 +15,7 @@ I'm a full-stack developer with a focus on backend development and DevOps. I als
 [![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)](https://git-scm.com) [![Bun](https://img.shields.io/badge/Bun-000?logo=bun&logoColor=fff)](https://bun.sh) [![Make](https://img.shields.io/badge/-Make-blue?logo=none)](https://www.gnu.org/software/make)
 
 ---
- [![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)]
+ [![Kubernetes](https://img.shields.io/badge/kubernetes-%23326ce5.svg?style=for-the-badge&logo=kubernetes&logoColor=white)](https://kubernetes.io)
  [![ArgoCD](https://img.shields.io/badge/-ArgoCD-ef7b4d?logo=argo&logoColor=white)](https://argo-cd.readthedocs.io/) [![Helm](https://img.shields.io/badge/Helm-0F1689?logo=helm&logoColor=fff)](https://helm.sh) [![Vault](https://img.shields.io/badge/-Vault-000000?logo=vault&logoColor=white)](https://www.vaultproject.io/) [![Grafana](https://img.shields.io/badge/-Grafana-F46800?logo=grafana&logoColor=white)](https://grafana.com/) [![Portainer](https://img.shields.io/badge/-Portainer-1e232a?logo=portainer&logoColor=white)](https://www.portainer.io/)
 
 ---
